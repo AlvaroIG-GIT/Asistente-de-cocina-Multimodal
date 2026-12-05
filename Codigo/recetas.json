@@ -1,0 +1,148 @@
+[
+  {
+    "id": "flan",
+    "nombre": "Flan",
+    "alias": ["flan"],
+    "imagen": "flan.jpg",
+    "ingredientes": [
+      "1 litro de leche entera",
+      "6 huevos",
+      "150 gramos de azúcar",
+      "1 cucharadita de extracto de vainilla",
+      "100 gramos de azúcar para el caramelo",
+      "2 cucharadas de agua"
+    ],
+    "pasos": [
+      {"texto": "Haz el caramelo: calienta 100 gramos de azúcar con 2 cucharadas de agua hasta que se dore.", "flan_1.jpg": "caramelo.jpg"},
+      {"texto": "Reparte el caramelo en los moldes y déjalo enfriar.", "flan_2.jpg": "moldes.jpg"},
+      {"texto": "Precalienta el horno a 160 grados.", "flan_3.jpg": "horno.jpg"},
+      {"texto": "Bate los 6 huevos con 150 gramos de azúcar junto con la vainilla. Añade la leche y mezcla sin hacer espuma.", "flan_4.jpg": "batir.jpg"},
+      {"texto": "Vierte la mezcla en los moldes y colócalos en una bandeja con agua caliente hasta la mitad del molde (baño maría).", "flan_5.jpg": "bano_maria.jpg"},
+      {"texto": "Hornea al baño maría durante 45 minutos.", "flan_6.jpg": "horno.jpg"},
+      {"texto": "Deja enfriar y guarda el flan en la nevera durante 4 horas.", "flan_7.jpg": "nevera.jpg"},
+      {"texto": "Desmolda con cuidado usando un cuchillo por los bordesy sirve.", "flan_8.jpg": "desmoldar.jpg"}
+    ]
+  },
+  {
+    "id": "tarta_de_queso",
+    "nombre": "Tarta de queso",
+    "alias": ["tarta de queso", "queso"],
+    "imagen": "tarta_de_queso.jpg",
+    "ingredientes": [
+      "250 gramos de galletas tipo María",
+      "100 gramos de mantequilla",
+      "600 gramos de queso crema",
+      "200 gramos de azúcar",
+      "4 huevos",
+      "200 mililitros de nata líquida",
+      "1 cucharada de zumo de limón",
+      "1 cucharadita de extracto de vainilla"
+    ],
+    "pasos": [
+      {"texto": "Precalienta el horno a 160 grados.", "tarta_de_queso_1.jpg": "horno.jpg"},
+      {"texto": "Tritura 250 gramos de galletas y mézclalas con 100 gramos de mantequilla derretida.", "tarta_de_queso_2.jpg": "triturar.jpg"},
+      {"texto": "Extiende la mezcla en el fondo de un molde desmontable y presiónala bien.", "tarta_de_queso_3.jpg": "moldes.jpg"},
+      {"texto": "Bate 600 gramos de queso crema con 200 gramos de azúcar hasta que quede suave.", "tarta_de_queso_4.jpg": "batir.jpg"},
+      {"texto": "Añade los 4 huevos de uno en uno, y después la nata, el zumo de limón y la vainilla.", "tarta_de_queso_5.jpg": "mezclar.jpg"},
+      {"texto": "Vierte la crema sobre la base de galleta.", "tarta_de_queso_6.jpg": "moldes.jpg"},
+      {"texto": "Hornea durante 50 minutos. El centro debe quedar un poco tembloroso.", "tarta_de_queso_7.jpg": "horno.jpg"},
+      {"texto": "Apaga el horno y deja reposar la tarta en la encimera hasta que deje de estar muy caliente.", "tarta_de_queso_8.jpg": "horno.jpg"},
+      {"texto": "Guarda la tarta en la nevera durante 6 horas antes de servirla.", "tarta_de_queso_9.jpg": "nevera.jpg"}
+    ]
+  },
+  {
+    "id": "tarta_de_la_abuela",
+    "nombre": "Tarta de la abuela",
+    "alias": ["tarta de la abuela", "abuela"],
+    "imagen": "tarta_de_la_abuela.jpg",
+    "ingredientes": [
+      "400 gramos de galletas María",
+      "500 mililitros de leche para la crema",
+      "200 mililitros de leche para mojar las galletas",
+      "4 yemas de huevo",
+      "100 gramos de azúcar",
+      "40 gramos de maicena",
+      "1 cucharadita de extracto de vainilla",
+      "200 gramos de chocolate negro",
+      "100 mililitros de nata líquida"
+    ],
+    "pasos": [
+      {"texto": "Calienta 500 mililitros de leche con la vainilla, sin que llegue a hervir.", "tarta_de_la_abuela_1.jpg": "hervir.jpg"},
+      {"texto": "Mezcla las 4 yemas con 100 gramos de azúcar y 40 gramos de maicena.", "tarta_de_la_abuela_2.jpg": "mezclar.jpg"},
+      {"texto": "Añade la leche caliente poco a poco, removiendo para evitar grumos, y devuelve la mezcla al fuego.", "tarta_de_la_abuela_3.jpg": "remover.jpg"},
+      {"texto": "Cocina a fuego suave sin dejar de remover hasta que espese, al terminar deja enfriar la crema.", "tarta_de_la_abuela_4.jpg": "remover.jpg"},
+      {"texto": "Moja las galletas en 200 mililitros de leche y cubre con ellas el fondo de una fuente.", "tarta_de_la_abuela_5.jpg": "galletas.jpg"},
+      {"texto": "Extiende una capa de crema y repite con galletas y crema hasta terminar. La última capa debe ser de crema.", "tarta_de_la_abuela_6.jpg": "capas.jpg"},
+      {"texto": "Derrite 200 gramos de chocolate con 100 mililitros de nata y extiéndelo por encima.", "tarta_de_la_abuela_7.jpg": "fundir.jpg"},
+      {"texto": "Guarda la tarta en la nevera durante 4 horas y sirve.", "tarta_de_la_abuela_8.jpg": "nevera.jpg"}
+    ]
+  },
+  {
+    "id": "mousse_de_chocolate",
+    "nombre": "Mousse de chocolate",
+    "alias": ["mousse de chocolate", "mus de chocolate", "chocolate"],
+    "imagen": "mousse_de_chocolate.jpg",
+    "ingredientes": [
+      "200 gramos de chocolate negro",
+      "400 mililitros de nata para montar bien fría",
+      "2 cucharadas de azúcar",
+      "1 pizca de sal"
+    ],
+    "pasos": [
+      {"texto": "Calienta 100 mililitros de nata sin que hierva y viértela sobre el chocolate troceado.", "mousse_de_chocolate_1.jpg": "hervir.jpg"},
+      {"texto": "Remueve hasta que el chocolate se funda y deja que se temple.", "mousse_de_chocolate_2.jpg": "fundir.jpg"},
+      {"texto": "Monta 300 mililitros de nata fría con 2 cucharadas de azúcar y 1 pizca de sal.", "mousse_de_chocolate_3.jpg": "montar.jpg"},
+      {"texto": "Añade un tercio de la nata montada al chocolate y mezcla bien.", "mousse_de_chocolate_4.jpg": "mezclar.jpg"},
+      {"texto": "Incorpora el resto con movimientos suaves, de abajo hacia arriba, para que no se baje.", "mousse_de_chocolate_5.jpg": "mezclar.jpg"},
+      {"texto": "Reparte la mousse en vasos.", "mousse_de_chocolate_6.jpg": "moldes.jpg"},
+      {"texto": "Guárdala en la nevera durante 3 horas antes de servirla.", "mousse_de_chocolate_7.jpg": "nevera.jpg"}
+    ]
+  },
+  {
+    "id": "natillas",
+    "nombre": "Natillas",
+    "alias": ["natillas"],
+    "imagen": "natillas.jpg",
+    "ingredientes": [
+      "1 litro de leche",
+      "6 yemas de huevo",
+      "120 gramos de azúcar",
+      "1 cucharada de maicena",
+      "1 rama de canela",
+      "1 corteza de limón",
+      "galletas"
+    ],
+    "pasos": [
+      {"texto": "Calienta 1 litro de leche con la rama de canela y la corteza de limón, sin que hierva.", "natillas_1.jpg": "hervir.jpg"},
+      {"texto": "Aparte, mezcla las 6 yemas con 120 gramos de azúcar y 1 cucharada de maicena.", "natillas_2.jpg": "mezclar.jpg"},
+      {"texto": "Retira la canela y el limón. Añade la leche caliente poco a poco, removiendo para evitar grumos.", "natillas_3.jpg": "remover.jpg"},
+      {"texto": "Devuelve la mezcla al cazo y cocina a fuego suave, removiendo, hasta que espese.", "natillas_4.jpg": "remover.jpg"},
+      {"texto": "Reparte las natillas en cuencos, añade una galleta encima y deja que se enfríen.", "natillas_5.jpg": "moldes.jpg"},
+      {"texto": "Guárdalas en la nevera durante 2 horas y sirve.", "natillas_6.jpg": "nevera.jpg"}
+    ]
+  },
+  {
+    "id": "bizcocho",
+    "nombre": "Bizcocho",
+    "alias": ["bizcocho"],
+    "imagen": "bizcocho.jpg",
+    "ingredientes": [
+      "1 yogur natural",
+      "3 medidas de harina",
+      "2 medidas de azúcar",
+      "1 medida de aceite de girasol",
+      "3 huevos",
+      "1 sobre de levadura química",
+      "aceite vegetal o mantequilla"
+    ],
+    "pasos": [
+      {"texto": "Precalienta el horno a 180 grados y engrasa un molde con aceite vegetal o mantequilla.", "bizcocho_1.jpg": "horno.jpg"},
+      {"texto": "Vacía el yogur en un cuenco y usa el vaso como medida para el resto.", "bizcocho_2.jpg": "mezclar.jpg"},
+      {"texto": "Añade los 3 huevos, 2 medidas de azúcar y 1 medida de aceite, y bate bien.", "bizcocho_3.jpg": "batir.jpg"},
+      {"texto": "Incorpora 3 medidas de harina junto con el sobre de levadura, pasadas por un colador.", "bizcocho_4.jpg": "tamizar.jpg"},
+      {"texto": "Mezcla hasta que no queden grumos y vierte la masa en el molde.", "bizcocho_5.jpg": "moldes.jpg"},
+      {"texto": "Hornea durante 35 minutos. Pincha con un palillo: hasta que salga limpio.", "bizcocho_6.jpg": "horno.jpg"},
+      {"texto": "Deja enfriar unos minutos, desmolda y sirve.", "bizcocho_7.jpg": "desmoldar.jpg"}
+    ]
+  }
+]
